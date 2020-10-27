@@ -20,13 +20,11 @@ Display display = Game.display("Main");
 
 ## 2. <span style="color:lightGreen">addScene(Scene scene, String alias)</span>
 
-This method is used to register a new scene to your program. 
-
-A more detailed information about scenes can be found in the scenes document.
+This method is used to register a new [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class) to your program. 
 
 ### Parameters:
 
-`Scene scene:` The scene you want to register. 
+`Scene scene:` The [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class)you want to register. 
 
 `String alias:` The name you want to register the scene with.
 
@@ -75,7 +73,7 @@ returns the scene with the given alias.
 
 ### <span style="color:green">getScenes()</span> 
 
-returns an map object `Map<String, Scene>` with all registered scenes.
+returns an map object `Map<String, Scene>` with all registered [scenes](https://github.com/Pegacraft/Age-engine/wiki/Scene-class).
 
 ### <span style="color:green">getDisplays()</span> 
 
