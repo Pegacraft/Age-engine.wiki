@@ -26,7 +26,7 @@ This method is used to register a new [scene](https://github.com/Pegacraft/Age-e
 
 `Scene scene:` The [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class) you want to register. 
 
-`String alias:` The name you want to register the scene with.
+`String alias:` The name you want to register the [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class) with.
 
 ### Examples:
 
