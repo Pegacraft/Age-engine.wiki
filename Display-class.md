@@ -113,13 +113,13 @@ display.setTitle("This is a display");
 
 ## 6. <span style="color:lightgreen">attachScene(String alias)</span> 
 
-This method is used to assign a scene to a window. The scene will than be shown in that window. 
+This method is used to assign a [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class) to a window. The [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class) will than be shown in that window. 
 
-A window without a scene will be empty and will just show the background color.
+A window without a [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class) will be empty and will just show the background color.
 
 ### Parameters:
 
-`String alias:` The alias of the scene you want to assign.
+`String alias:` The alias of the [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class) you want to assign.
 
 ### Examples:
 
@@ -138,7 +138,7 @@ display.attachScene("Main");
 
 ## <span style="color:green">getAttachedScene()</span>
 
-Returns the currently assigned scene.
+Returns the currently assigned [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class).
 
 ## <span style="color:green">bs()</span>
 
