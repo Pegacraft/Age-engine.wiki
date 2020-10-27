@@ -3,3 +3,5 @@
 ## Classes:
 
 ### [Game class](https://github.com/Pegacraft/Age-engine/wiki/Game-class)
+
+### [Display class](https://github.com/Pegacraft/Age-engine/wiki/Display-class)
