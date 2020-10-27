@@ -6,11 +6,11 @@
 
 ## 1. <span style="color:lightGreen">display(String name)</span>
 
-This is the method used to create a new Display(Window). 
+This is the method used to create a new [Display](https://github.com/Pegacraft/Age-engine/wiki/Display-class)(Window). 
 
 ### Parameters:
 
-`String name:` The name you want to register the display with.
+`String name:` The name you want to register the [display](https://github.com/Pegacraft/Age-engine/wiki/Display-class) with.
 
 ### Examples:
 
@@ -24,7 +24,7 @@ This method is used to register a new [scene](https://github.com/Pegacraft/Age-e
 
 ### Parameters:
 
-`Scene scene:` The [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class)you want to register. 
+`Scene scene:` The [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class) you want to register. 
 
 `String alias:` The name you want to register the scene with.
 
@@ -69,7 +69,7 @@ Game.start();
 
 ### <span style="color:green">getScene(String alias)</span> 
 
-returns the scene with the given alias.
+returns the [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class) with the given alias.
 
 ### <span style="color:green">getScenes()</span> 
 
@@ -77,4 +77,4 @@ returns an map object `Map<String, Scene>` with all registered [scenes](https://
 
 ### <span style="color:green">getDisplays()</span> 
 
-returns an map object `Map<String, Display>` with all registered displays.
+returns an map object `Map<String, Display>` with all registered [displays](https://github.com/Pegacraft/Age-engine/wiki/Display-class).
