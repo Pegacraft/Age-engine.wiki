@@ -1,6 +1,7 @@
 # Directory
 
-## Classes:
+## Main classes:
+- The most important classes in the engine.
 
 ### [Game class](https://github.com/Pegacraft/Age-engine/wiki/Game-class)
 
