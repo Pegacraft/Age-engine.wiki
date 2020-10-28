@@ -155,6 +155,6 @@ It is used if you want to interact with the [keyboard](https://github.com/Pegacr
 
 ## <span style="color:pink">mouseListener</span>
 
-This variable is the `mouseListener` of the display. To find out more about `mouseListener` look up the documentation.
+This variable is the `mouseListener` of the display. To find out more about `mouseListener` click [here](https://github.com/Pegacraft/Age-engine/wiki/Mouse-listener).
 
-It is used if you want to interact with the mouse in your program.
+It is used if you want to interact with the [mouse](https://github.com/Pegacraft/Age-engine/wiki/Mouse-listener) in your program.
