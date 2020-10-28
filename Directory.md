@@ -9,6 +9,8 @@
 
 ### - [Scene class](https://github.com/Pegacraft/Age-engine/wiki/Scene-class)
 
+### - [Graphics class](https://github.com/Pegacraft/Age-engine/wiki/Graphics-class)
+
 ### - [Entity interface](https://github.com/Pegacraft/Age-engine/wiki/Entity-interface)
 
 ## Listeners:
