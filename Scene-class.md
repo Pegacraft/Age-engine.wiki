@@ -149,9 +149,9 @@ The display this scene is attached to.
 
 ## <span style="color:pink">keyListener</span>
 
-This variable is the `keyListener` of the display. To find out more about `keyListers` look up the documentation.
+This variable is the `keyListener` of the display. To find out more about `keyListers` click [here](https://github.com/Pegacraft/Age-engine/wiki/Keyboard-listener).
 
-It is used if you want to interact with the keyboard in your program.
+It is used if you want to interact with the [keyboard](https://github.com/Pegacraft/Age-engine/wiki/Keyboard-listener) in your program.
 
 ## <span style="color:pink">mouseListener</span>
 
