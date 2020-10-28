@@ -46,7 +46,7 @@ public void init() {
 
 ## 2. <span style="color:lightgreen">logicLoop()</span>
 
-This abstract method gets executed 60 times per second (if you didn't change the frame rate in with `Game.setFrameRate()`) This loop is most commonly used for the logic in a scene, that cant be handled by the objects themselves. 
+This abstract method gets executed 60 times per second (if you didn't change the frame rate with `Game.setFrameRate()`) This loop is most commonly used for the logic in a scene, that cant be handled by the objects themselves. 
 
 ### Examples:
 
@@ -75,7 +75,7 @@ public void logicLoop() {
 
 ## 3. <span style="color:lightgreen">renderLoop()</span>
 
-This abstract method gets executed 60 times per second (if you didn't change the frame rate in with `Game.setFrameRate()`) This loop is most commonly used for the rendering graphics, that cant be shown by the objects themselves.
+This abstract method gets executed 60 times per second (if you didn't change the frame rate with `Game.setFrameRate()`) This loop is most commonly used for the rendering graphics, that cant be shown by the objects themselves.
 
 ### Examples:
 
