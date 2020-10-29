@@ -2,7 +2,7 @@
 
 ### This class is used to create hitboxes. These can be used in many different ways like listed below. The hitbox is an [entity](https://github.com/Pegacraft/Age-engine/wiki/Entity-interface) and theirfor needs to be added to a [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class).
 
-## Usage and use cases:
+## Usage:
 
 To create a hitbox, you need to initialise it like shown in the following example.
 
