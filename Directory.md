@@ -21,5 +21,6 @@
 ### - [Mouse listener](https://github.com/Pegacraft/Age-engine/wiki/Mouse-listener)
 
 ## Mechanics:
+- All mechanics, the engine supports.
 
 ### - [Hitbox class](https://github.com/Pegacraft/Age-engine/wiki/Hitbox-class)
