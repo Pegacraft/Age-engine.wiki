@@ -25,6 +25,10 @@ Graphics.moveCam(100, 100);
 
 Returns the camera position as a `Point`.
 
+## <span style="color:green">screenCenter()</span>
+
+Returns the exact center of the screen as a `Point`.
+
 ## Public variables:
 
 
