@@ -11,7 +11,7 @@
 
 ### - [Graphics class](https://github.com/Pegacraft/Age-engine/wiki/Graphics-class)
 
-### - [Entity interface](https://github.com/Pegacraft/Age-engine/wiki/Entity-interface)
+### - [Entity class](https://github.com/Pegacraft/Age-engine/wiki/Entity-interface)
 
 ## Listeners:
 - All listeners handled by the engine.
