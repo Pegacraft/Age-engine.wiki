@@ -1,12 +1,12 @@
-# <u>Entity interface</u>
+# <u>Entity class</u>
 
-### This interface is the ground structure for creating an entity/object for a [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class). It has to be implemented in another class.
+### This class is the ground structure for creating an entity/object for a [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class). Another class has to extend it.
 
 ### Examples:
 
 ```java
-//implementation of the entity interface.
-pulbic class Player implements Entity {
+//implementation of the entity class.
+pulbic class Player extends Entity {
     @Override
     public void init() {
     }
@@ -21,7 +21,7 @@ pulbic class Player implements Entity {
 }
 ```
 
-Every class that inherits this interface will be called `entity` in this documentation.
+Every class that inherits this extends will be called `entity` in this documentation.
 
 ## Use cases:
 
