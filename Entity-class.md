@@ -65,3 +65,18 @@ This method gets executed 60 times per second (if you didn't change it with `Gam
 
 This method gets executed 60 times per second (if you didn't change it with `Game.setFrameRate()`). It is most commonly used for the graphics and design of the entity.
 
+### Every entity has an `x` and `y` position, a `rotation` and a `rotationPos`. None of these variables have to assigned in the constructor. If you dont set them, they will be `0` or `null`. All of these variables are public, so they can be changed directly.
+
+## X and Y variables:
+These variables set the position of your entity in the scene.
+
+## The rotation:
+This is the rotation of the entity in radiants. The engine will automaticly rotate all graphics in the renderLoop to fit the set rotation.
+
+## The RotationPos:
+This variable is the point, where the the graphics should be rotated around. 
+
+## Methods:
+
+## rotateTo(Point p):
+This method is used to rotate the object, so it faces the given Point p. 
