@@ -23,7 +23,7 @@ display.setFullScreen(true);
 //create display:
 Display display = Game.display("Game");
 //set windowed:
-display. setFullScreen(false);
+display.setFullScreen(false);
 ```
 
 ## 2. <span style="color:lightgreen">setSize(int width, int height)</span> 
