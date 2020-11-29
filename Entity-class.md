@@ -21,7 +21,7 @@ pulbic class Player extends Entity {
 }
 ```
 
-Every class that inherits this extends will be called `entity` in this documentation.
+Every class that extends this will be called `entity` in this documentation.
 
 ## Use cases:
 
