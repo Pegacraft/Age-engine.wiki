@@ -80,3 +80,6 @@ This variable is the point, where the the graphics should be rotated around.
 
 ## rotateTo(Point p):
 This method is used to rotate the object, so it faces the given Point p. 
+
+## moveTo(Point p, int speed):
+This method moves the entity to the given point in the set speed. (I recommend using values over 3 because with lower values, the result would be greatly impacted)
