@@ -125,7 +125,7 @@ addObject(player);
 removeObject(player);
 ```
 
-## 6. <span style="color:lightgreen">removeAll(Entity obj)</span>
+## 6. <span style="color:lightgreen">removeAll()</span>
 
 This method is used to remove all entitys from the scene.
 
