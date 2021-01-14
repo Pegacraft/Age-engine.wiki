@@ -1,7 +1,6 @@
 # <u> Hitbox class</u>
 
-### This class is used to create hitboxes. These can be used in many different ways like listed below. The hitbox is an [entity](https://github.com/Pegacraft/Age-engine/wiki/Entity-interface) and theirfor needs to be added to a [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class).
-
+### This class is used to create hitboxes. These can be used in many different ways like listed below. 
 ## Usage:
 
 To create a hitbox, you need to initialise it like shown in the following example.
@@ -13,17 +12,11 @@ The constructor takes the following parameters:
 ```java
 //Creates a hitbox that looks like a rectangle
 Hitbox hitbox = new Hitbox(new Point(100, 100), Point(200, 200));
-
-//add the hitbox to the scene
-addObject(hitbox);
 ```
 
  ```java
 //Creates a hitbox that looks like an triangle
 Hitbox hitbox = new Hitbox(new Point(100, 100), new Point(100, 200), Point(200, 200));
-
-//add the hitbox to the scene
-addObject(hitbox);
  ```
 
 ## Use cases:
@@ -48,9 +41,6 @@ This method returns `true` if a hitbox or a point is inside the hitbox that exec
 //Create a hitbox
 Hitbox hitbox = new Hitbox(new Point(100, 100), Point(200, 200));
 
-//add the hitbox to the scene
-addObject(hitbox);
-
 //Check if a point is inside the hitbox
 if(hitbox.isInside(new Point(150, 150))){
     System.out.println("The point is inside!");
@@ -61,10 +51,6 @@ if(hitbox.isInside(new Point(150, 150))){
 //Create two hitboxes
 Hitbox a = new Hitbox(new Point(100, 100), Point(200, 200));
 Hitbox b = new Hitbox(new Point(50, 50), Point(150, 150));
-
-//add the hitboxes to the scene
-addObject(a);
-addObject(b);
 
 //Check if hitbox b is inside the hitbox a
 if(hitbox.isInside(b)){
@@ -94,9 +80,6 @@ If x and y point are not given, the method will calculate the middle of the hitb
 //Create an hitbox
 Hitbox a = new Hitbox(new Point(100, 100), Point(200, 200));
 
-//add the hitbox to the scene
-addObject(a);
-
 //Rotate the hitbox a by 0.1 Rad around its center
 a.rotate(0.1);
     
@@ -116,9 +99,6 @@ You can do that via the following way:
 ```java
 //Create an hitbox
 Hitbox a = new Hitbox(new Point(100, 100), Point(200, 200));
-
-//add the hitbox to the scene
-addObject(a);
 
 //Show the hitbox in the render loop.
 @Override
