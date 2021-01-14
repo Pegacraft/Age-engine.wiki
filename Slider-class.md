@@ -1,6 +1,6 @@
 # Slider Class
 
-### This object can be used to create a slider in a (scene)[https://github.com/Pegacraft/Age-engine/wiki/Scene-class]. It can be used for a volume slider, or similar things.
+### This object can be used to create a slider in a [scene](https://github.com/Pegacraft/Age-engine/wiki/Scene-class). It can be used for a volume slider, or similar things.
 
 ## Initialisation
 
