@@ -117,7 +117,7 @@ This method is used to remove an entity from the scene.
 ### Examples:
 
 ```java
-//Create a new player (must implement the entity interface)
+//Create a new player (must implement the entity class)
 Player player = new Player();
 //add the player to the scene
 addObject(player);
@@ -125,6 +125,20 @@ addObject(player);
 removeObject(player);
 ```
 
+## 6. <span style="color:lightgreen">removeAll(Entity obj)</span>
+
+This method is used to remove all entitys from the scene.
+
+### Examples:
+
+```java
+//Create a new player (must implement the entity class)
+Player player = new Player();
+//add the player to the scene
+addObject(player);
+//remove all entities
+removeAll();
+```
 
 
 ## Getter and setter:
