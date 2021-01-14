@@ -63,9 +63,9 @@ This method gets executed 60 times per second (if you didn't change it with `Gam
 
 ## 3. <span style="color:lightgreen">renderLoop()</span>
 
-## Every entity can store other entities. If you want to learn more about the commands used for these actions, click [here](https://github.com/Pegacraft/Age-engine/wiki/Scene-class#4-addobjectentity-obj)
-
 This method gets executed 60 times per second (if you didn't change it with `Game.setFrameRate()`). It is most commonly used for the graphics and design of the entity.
+
+## Every entity can store other entities. If you want to learn more about the commands used for these actions, click [here](https://github.com/Pegacraft/Age-engine/wiki/Scene-class#4-addobjectentity-obj)
 
 ### Every entity has an `x` and `y` position, a `width` and a `height`, a `rotation` and a `rotationPos`. None of these variables have to assigned in the constructor. If you dont set them, they will be `0` or `null`. All of these variables are public, so they can be changed directly.
 
