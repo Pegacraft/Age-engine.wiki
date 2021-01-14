@@ -24,3 +24,5 @@
 - All mechanics, the engine supports.
 
 ### - [Hitbox class](https://github.com/Pegacraft/Age-engine/wiki/Hitbox-class)
+
+### - [Slider class](https://github.com/Pegacraft/Age-engine/wiki/Slider-class)
