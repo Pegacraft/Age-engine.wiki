@@ -94,5 +94,5 @@ This method is used to move the entity.
 
 ## isAnchored(boolean b)
 This method anchores the `x` and `y` coordinates to the position of the camera. While this is set to true, you wont be able to modify these values.
-If you want to offset the position of the entity, use the `setAnchorX(int offsetX)` and the `setAnchorY(int offsety)` or the
+If you want to offset the position of the entity, use the `setAnchorX(int offsetX)` and the `setAnchorY(int offsetY)` or the
 `setAnchor(int offsetX, int offsetY)` method.  
